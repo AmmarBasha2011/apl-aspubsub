@@ -1,0 +1,20 @@
+{
+  "name": "aspubsub",
+  "package": "aspubsub",
+  "version": "1.0.0",
+  "title": "مكتبة aspubsub للغة APL",
+  "description": "مكتبة aspubsub للغة APL. كلمات عربية للغة APL تلف حزمة aspubsub.",
+  "entry": "aspubsub_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aspubsub"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aspubsub"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aspubsub"
+}
